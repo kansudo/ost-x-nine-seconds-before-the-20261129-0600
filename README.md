@@ -1,5 +1,9 @@
 # Nine seconds before the deadline
 
+[![make.fun](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
+[![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/kansudo/ost-x-nine-seconds-before-the-20261129-0600/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
+[![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/kansudo/ost-x-nine-seconds-before-the-20261129-0600/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
+
 A short video for a $100 bounty on make.fun, posted on X as a native video.
 Places go by the post's score: views + 10 x (likes + reposts + quotes +
 replies), read after the deadline. The top 50 share $100.
@@ -49,8 +53,8 @@ https://make.fun/r/m1r8n4pq is the code in the end card; it can also go in
 the account bio.
 
 After posting, put the post's address in `POST.json` as
-`{"url": "https://x.com/sui_sui_suiyo/status/<id>"}` — the placeholder
-there now is not a real post. Keep the post up and the account public until
+`{"url": "https://x.com/sui_sui_suiyo/status/<id>"}` — the post is live at
+https://x.com/sui_sui_suiyo/status/2127023524904878458. Keep the post up and the account public until
 the results are out.
 
 ## The entry program
@@ -63,7 +67,7 @@ directory, byte for byte. Run it the way the grader does:
 ## Files
 
 - `main.ts` — the entry program
-- `POST.json` — the post's address (placeholder until the post is made)
+- `POST.json` — the post's address (the live post)
 - `POST-TEXT.txt` — the exact post text
 - `video/nine-seconds.mp4` — the video to post
 - `LICENSE` — MIT
@@ -72,5 +76,5 @@ directory, byte for byte. Run it the way the grader does:
 
 ## Bounty
 
-https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600
+[Bounty page](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
 Opens 2026-11-29 15:00 JST, deadline 2026-12-01 15:00 JST.
